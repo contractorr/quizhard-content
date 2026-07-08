@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "2026-07-07-switzerland-qf",
+   "date": "2026-07-07",
+   "category": "sport",
+   "headline": "Switzerland reach first World Cup quarter-final since 1954",
+   "question": "Which country reached its first FIFA World Cup quarter-final since 1954 by beating Colombia on penalties in 2026?",
+   "answer": "Switzerland",
+   "fact": "1954 was the year Switzerland hosted the World Cup.",
+   "source": "https://www.cbssports.com/soccer/news/colombia-switzerland-live-updates-world-cup-2026-score-result/live/"
+  },
+  {
+   "id": "2026-07-07-nato-ankara",
+   "date": "2026-07-07",
+   "category": "world",
+   "headline": "NATO summit opens in Ankara amid Greenland row",
+   "question": "Which city hosted the 2026 NATO summit, where the US president renewed calls to control Greenland?",
+   "answer": "Ankara, Turkey",
+   "fact": "Donald Trump also said the US would lift 2020 sanctions on Turkey over its purchase of Russian defence missiles.",
+   "source": "https://www.cnbc.com/2026/07/07/trump-nato-summit-greenland-us-troops-europe.html"
+  },
+  {
+   "id": "2026-07-07-messi-nine",
+   "date": "2026-07-07",
+   "category": "sport",
+   "headline": "Messi becomes first player to score in nine straight World Cup games",
+   "question": "In 2026, which player became the first to score in nine consecutive FIFA World Cup matches?",
+   "answer": "Lionel Messi",
+   "fact": "Days earlier Messi had also become the first player to reach 30 World Cup appearances and 20 World Cup goals.",
+   "source": "https://abcnews.com/Sports/wireStory/lionel-messi-scores-eighth-goal-years-world-cup-134559241"
+  },
+  {
+   "id": "2026-07-07-ioc-russia",
+   "date": "2026-07-07",
+   "category": "sport",
+   "headline": "IOC lifts ban on Russian athletes ahead of LA 2028",
+   "question": "In 2026, the International Olympic Committee lifted its ban on which country's athletes ahead of the Los Angeles Summer Olympics?",
+   "answer": "Russia",
+   "fact": "Russian athletes had been barred from competing under their own flag over doping and the 2022 invasion of Ukraine.",
+   "source": "https://www.theguardian.com/sport/2026/jul/07/ioc-lifts-suspension-russia-compete-la-2028-olympics"
+  },
+  {
+   "id": "2026-07-06-hamas-stepdown",
+   "date": "2026-07-06",
+   "category": "world",
+   "headline": "Hamas announces its government will step down in Gaza",
+   "question": "In July 2026, which group announced its government would step down to allow a technocratic administration in the Gaza Strip?",
+   "answer": "Hamas",
+   "fact": "The step was stipulated in the Gaza peace plan of October 2025; the international Board of Peace said it would assess implementation.",
+   "source": "https://www.aljazeera.com/news/2026/7/6/hamas-announces-dissolution-of-gaza-governing-body"
+  },
+  {
+   "id": "2026-07-05-norway-brazil",
+   "date": "2026-07-05",
+   "category": "sport",
+   "headline": "Norway reach first World Cup quarter-final, eliminating Brazil",
+   "question": "Which Scandinavian country beat Brazil 2-1 to reach its first FIFA World Cup quarter-final in 2026?",
+   "answer": "Norway",
+   "fact": "Brazil's defeat in the round of 16 was their earliest World Cup exit since 1990.",
+   "source": "https://www.rfi.fr/en/sports/20260705-haaland-knocks-brazil-out-of-world-cup-as-norway-reach-quarters"
+  },
+  {
+   "id": "2026-07-05-hayabusa2",
+   "date": "2026-07-05",
+   "category": "science",
+   "headline": "Japan's Hayabusa2 flies past asteroid Torifune",
+   "question": "Which Japanese spacecraft performed a flyby of the asteroid 98943 Torifune in July 2026?",
+   "answer": "Hayabusa2",
+   "fact": "The asteroid-sampling spacecraft, famous for returning material from Ryugu in 2020, made the flyby during its extended mission.",
+   "source": "https://www3.nhk.or.jp/nhkworld/en/news/20260705_01/"
+  },
+  {
+   "id": "2026-07-04-us-250",
+   "date": "2026-07-04",
+   "category": "world",
+   "headline": "United States marks its 250th Independence Day",
+   "question": "What major national milestone did the United States celebrate on 4 July 2026?",
+   "answer": "Its 250th anniversary (Semiquincentennial) of the Declaration of Independence",
+   "fact": "The Semiquincentennial marks 250 years since the Declaration of Independence was ratified in 1776.",
+   "source": "https://www.bbc.com/news/live/c20y3rzq0w1t"
+  },
+  {
+   "id": "2026-07-04-eala-swiatek",
+   "date": "2026-07-04",
+   "category": "sport",
+   "headline": "Alexandra Eala stuns defending champion Świątek at Wimbledon",
+   "question": "Which Filipino tennis player beat defending champion Iga Świątek at Wimbledon 2026, becoming the first player from her country to reach the fourth round of a major?",
+   "answer": "Alexandra Eala",
+   "fact": "Eala's third-round win made her the first Filipino singles player to reach the last 16 of a Grand Slam tournament.",
+   "source": "https://apnews.com/article/wimbledon-swiatek-fritz-zverev-score-rybakina-c6bc87e0a1f0493f76429237ffe54416"
+  },
+  {
+   "id": "2026-07-03-khamenei-funeral",
+   "date": "2026-07-03",
+   "category": "world",
+   "headline": "State funeral of Iran's former supreme leader Ali Khamenei begins",
+   "question": "The 2026 state funeral of which country's former supreme leader drew millions of mourners in Tehran?",
+   "answer": "Iran (Ali Khamenei)",
+   "fact": "Khamenei was killed in an airstrike on the first day of the 2026 Iran war in February. His body lay in state at Tehran's Grand Mosalla before processions in Qom and Najaf.",
+   "source": "https://www.france24.com/en/live-news/20260703-iranians-begin-to-gather-for-khamenei-funeral-ceremonies"
+  },
+  {
+   "id": "2026-07-03-cambodia-king",
+   "date": "2026-07-03",
+   "category": "royals",
+   "headline": "Cambodia's King Sihamoni returns home after cancer treatment",
+   "question": "Which country's king, Norodom Sihamoni, returned home in July 2026 after prostate cancer treatment in Beijing?",
+   "answer": "Cambodia",
+   "fact": "The Royal Palace confirmed the King had undergone treatment and surgery in China before returning.",
+   "source": "https://www.straitstimes.com/asia/se-asia/cambodian-king-returns-from-china-after-cancer-treatment"
+  },
+  {
+   "id": "2026-07-01-sony-discs",
+   "date": "2026-07-01",
+   "category": "culture",
+   "headline": "Sony to stop releasing PlayStation games on disc from 2028",
+   "question": "Which games company announced it will stop releasing new titles on physical discs from January 2028?",
+   "answer": "Sony (PlayStation)",
+   "fact": "Sony cited consumer preference for digital media; new titles will be sold through the PlayStation Store and other digital retailers.",
+   "source": "https://www.france24.com/en/live-news/20260701-sony-says-to-stop-releasing-playstation-games-on-discs"
+  },
+  {
+   "id": "2026-07-01-kyiv-strike",
+   "date": "2026-07-01",
+   "category": "world",
+   "headline": "Major Russian missile attack on Kyiv kills at least 30",
+   "question": "Which capital city suffered a Russian missile and drone attack in July 2026 that killed at least 30 people?",
+   "answer": "Kyiv",
+   "fact": "More than 50,000 civilians sheltered underground during one of the largest attacks on the Ukrainian capital of the war.",
+   "source": "https://apnews.com/article/russia-ukraine-war-kyiv-missile-drone-attack-384d5b6bcdfc6e7d8c18f25130332ef7"
+  },
+  {
+   "id": "2026-07-01-icc-withdrawal",
+   "date": "2026-07-01",
+   "category": "world",
+   "headline": "Burkina Faso, Mali and Niger begin withdrawal from the ICC",
+   "question": "Which three Sahel countries began a year-long withdrawal from the International Criminal Court in 2026?",
+   "answer": "Burkina Faso, Mali and Niger",
+   "fact": "The ICC confirmed the junta-led states had initiated the withdrawal process.",
+   "source": "https://www.reuters.com/world/africa/icc-confirms-burkina-faso-mali-niger-move-leave-court-2026-07-02/"
+  },
+  {
+   "id": "2026-06-30-scotus-birthright",
+   "date": "2026-06-30",
+   "category": "world",
+   "headline": "US Supreme Court strikes down birthright citizenship order",
+   "question": "In June 2026, the US Supreme Court ruled 6-3 that a presidential order restricting what constitutional right was unlawful?",
+   "answer": "Birthright citizenship (under the 14th Amendment)",
+   "fact": "Chief Justice John Roberts wrote that citizenship \"was the right to have rights\".",
+   "source": "https://apnews.com/article/supreme-court-birthright-citizenship-trump-immigration-c73cf0c70bb550ebf0a55fafddbd935c"
+  },
+  {
+   "id": "2026-06-30-korea-first-female-pm",
+   "date": "2026-06-30",
+   "category": "world",
+   "headline": "South Korea approves first female prime minister in 20 years",
+   "question": "Which country approved Han Seong-sook as its first female prime minister in two decades in June 2026?",
+   "answer": "South Korea",
+   "fact": "The National Assembly approved her nomination; the main opposition People Power Party boycotted the vote.",
+   "source": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-confirms-former-naver-ceo-han-seong-sook-prime-minister-2026-06-30/"
+  },
+  {
+   "id": "2026-06-29-vagrancy-act",
+   "date": "2026-06-29",
+   "category": "world",
+   "headline": "Rough sleeping decriminalised in England and Wales",
+   "question": "The repeal of which 202-year-old Act decriminalised rough sleeping in England and Wales in 2026?",
+   "answer": "The Vagrancy Act (1824)",
+   "fact": "The UK government said a new law will aim at preventing homelessness rather than punishing it.",
+   "source": "https://www.housingtoday.co.uk/news/rough-sleeping-decriminalised-as-vagrancy-act-abolished/5142937.article"
+  },
+  {
+   "id": "2026-06-29-paraguay-germany",
+   "date": "2026-06-29",
+   "category": "sport",
+   "headline": "Paraguay knock Germany out of the World Cup on penalties",
+   "question": "Which South American team knocked Germany out of the 2026 World Cup round of 32 on penalties, in one of the biggest upsets in tournament history?",
+   "answer": "Paraguay",
+   "fact": "Paraguay won 4-3 on penalties after a 1-1 draw — rated the largest World Cup upset since 2018 and the fourth-largest ever. Paraguay's president declared a national holiday.",
+   "source": "https://www.nytimes.com/athletic/7400918/2026/06/29/germany-penalty-world-cup-breakdown/"
+  },
+  {
+   "id": "2026-06-29-michael-biopic",
+   "date": "2026-06-29",
+   "category": "culture",
+   "headline": "'Michael' becomes the highest-grossing biopic ever",
+   "question": "Which 2026 film overtook Oppenheimer to become the highest-grossing biopic of all time?",
+   "answer": "Michael (the Michael Jackson biopic)",
+   "fact": "The film about Michael Jackson passed US$977 million at the worldwide box office.",
+   "source": "https://www.the-independent.com/arts-entertainment/films/news/michael-box-office-oppenheimer-bohemian-rhapsody-b3004706.html"
+  },
+  {
+   "id": "2026-06-29-mh370-search",
+   "date": "2026-06-29",
+   "category": "world",
+   "headline": "Malaysia extends the search for flight MH370 to 2027",
+   "question": "The search for which missing airliner, lost in 2014 with 239 people aboard, was extended to June 2027?",
+   "answer": "Malaysia Airlines Flight 370 (MH370)",
+   "fact": "Malaysia extended Ocean Infinity's search contract on a no-find, no-fee basis.",
+   "source": "https://www.ndtv.com/world-news/malaysia-airlines-flight-mh370-search-for-flight-mh370-extended-for-a-year-12-years-after-disappearance-11701977"
+  },
+  {
+   "id": "2026-06-29-fujimori-peru",
+   "date": "2026-06-29",
+   "category": "elections",
+   "headline": "Keiko Fujimori confirmed as Peru's first elected female president",
+   "question": "Who became Peru's first elected female president in 2026?",
+   "answer": "Keiko Fujimori",
+   "fact": "Electoral authorities confirmed the Popular Force candidate's victory after 22 days of vote counting.",
+   "source": "https://www.dw.com/en/peru-fujimori-declared-winner-of-presidential-election/a-77760522"
+  },
+  {
+   "id": "2026-06-29-antarctic-dinosaur",
+   "date": "2026-06-29",
+   "category": "science",
+   "headline": "Earliest-known Antarctic dinosaur bone identified",
+   "question": "A fossil vertebra collected on James Ross Island in 1985 was identified in 2026 as the earliest-known dinosaur bone from which continent?",
+   "answer": "Antarctica",
+   "fact": "Palaeontologists identified the tail bone as belonging to a titanosaur.",
+   "source": "https://www.bbc.com/news/articles/cdep67jnn9zo"
+  },
+  {
+   "id": "2026-06-28-new-caledonia",
+   "date": "2026-06-28",
+   "category": "elections",
+   "headline": "New Caledonia holds first legislative election since 2019",
+   "question": "Which French Pacific territory held its first legislative election since 2019 in June 2026, after years of unrest and delays?",
+   "answer": "New Caledonia",
+   "fact": "Preliminary results gave the separatist bloc 26 of 54 Congress seats and the loyalist bloc 24, with Oceanian Awakening holding the balance.",
+   "source": "https://www.rnz.co.nz/news/pacific/632442/heavy-security-deployed-as-new-caledonia-s-crucial-elections-begin"
+  },
+  {
+   "id": "2026-06-28-armenian-genocide",
+   "date": "2026-06-28",
+   "category": "world",
+   "headline": "Israel's government approves recognition of the Armenian genocide",
+   "question": "In June 2026, which country's government unanimously approved recognising the Armenian genocide, pending parliamentary ratification?",
+   "answer": "Israel",
+   "fact": "The recognition covers the World War I-era mass killings of Armenians by the Ottoman Empire.",
+   "source": "https://www.lemonde.fr/en/international/article/2026/06/28/israel-government-recognizes-armenian-genocide-in-rebuke-to-turkey_6754948_4.html"
+  },
+  {
+   "id": "2026-06-27-vucic-resign",
+   "date": "2026-06-27",
+   "category": "world",
+   "headline": "Serbia's president announces he will resign",
+   "question": "Which European president announced in June 2026 that he would resign amid anti-corruption protests?",
+   "answer": "Aleksandar Vučić (Serbia)",
+   "fact": "Vučić said he would resign within weeks and call early presidential and parliamentary elections, following sustained anti-corruption protests.",
+   "source": "https://apnews.com/article/serbia-president-resign-election-vucic-protests-opposition-af12b9ce0a06568444ad41d388e6e232"
+  },
+  {
+   "id": "2026-06-27-germany-heat-record",
+   "date": "2026-06-27",
+   "category": "world",
+   "headline": "Germany records its highest-ever temperature: 41.5°C",
+   "question": "What national record did Germany set on 27 June 2026, with a reading of 41.5°C in Saxony-Anhalt?",
+   "answer": "Its highest temperature ever recorded",
+   "fact": "The Czech Republic and Denmark set national heat records the same day, during a heatwave that killed more than 1,300 people across Europe.",
+   "source": "https://apnews.com/article/europe-heat-germany-france-uk-69b2d990486f4b645c9ad6ea4252888c"
+  },
+  {
+   "id": "2026-06-26-uk-june-record",
+   "date": "2026-06-26",
+   "category": "world",
+   "headline": "UK records its hottest June day ever at 37.3°C",
+   "question": "In which county was the UK's record June temperature of 37.3°C provisionally set in 2026?",
+   "answer": "Suffolk (Santon Downham)",
+   "fact": "The Met Office recorded 37.3°C at Santon Downham, Suffolk, during the 2026 European heatwaves, breaking the previous UK June record set only a day earlier in Somerset.",
+   "source": "https://www.bbc.co.uk/news/live/c7vy8ql6rgnt"
+  },
+  {
+   "id": "2026-06-26-lebanon-framework",
+   "date": "2026-06-26",
+   "category": "world",
+   "headline": "Israel, Lebanon and the US sign trilateral framework agreement",
+   "question": "Which two Middle Eastern countries signed a US-brokered framework agreement in Washington in June 2026, covering troop withdrawal and the disarmament of Hezbollah?",
+   "answer": "Israel and Lebanon",
+   "fact": "The agreement provides for the transfer of two Israeli-held areas to Lebanese army control and establishes a process for disarming Hezbollah.",
+   "source": "https://www.rfi.fr/en/international-news/20260626-lebanon-israel-us-sign-trilateral-framework-agreement-in-washington"
+  },
+  {
+   "id": "2026-06-26-eurovision-canada",
+   "date": "2026-06-26",
+   "category": "culture",
+   "headline": "Canada cleared to join Eurovision 2027 in Bulgaria",
+   "question": "Which North American country was approved to make its Eurovision Song Contest debut in 2027?",
+   "answer": "Canada",
+   "fact": "The European Broadcasting Union approved Canada's possible participation in the 2027 contest, to be held in Bulgaria — which would be Canada's first appearance.",
+   "source": "https://www.bbc.co.uk/news/articles/cy06yzp4r0eo"
+  },
+  {
+   "id": "2026-06-26-cape-verde-worldcup",
+   "date": "2026-06-26",
+   "category": "sport",
+   "headline": "Cape Verde become smallest nation to reach a World Cup knockout stage",
+   "question": "In 2026, which island nation became the smallest country ever to reach the FIFA World Cup knockout stage?",
+   "answer": "Cape Verde",
+   "fact": "Tournament debutants Cape Verde finished second in Group H, becoming the smallest nation by population to reach the knockout stage of a World Cup.",
+   "source": "https://www.france24.com/en/live-news/20260627-why-not-cape-verde-eye-seismic-world-cup-shock-against-argentina"
+  },
+  {
+   "id": "2026-06-26-burkina-france",
+   "date": "2026-06-26",
+   "category": "world",
+   "headline": "Burkina Faso severs diplomatic relations with France",
+   "question": "Which West African country cut diplomatic ties with France in June 2026, citing sovereignty concerns?",
+   "answer": "Burkina Faso",
+   "fact": "Burkina Faso's military government severed relations with its former colonial power, part of a wider regional shift that also saw it begin withdrawing from the International Criminal Court days later.",
+   "source": "https://www.reuters.com/world/africa/burkina-faso-breaks-off-diplomatic-relations-with-france-2026-06-26/"
+  },
+  {
+   "id": "2026-06-24-venezuela-earthquake",
+   "date": "2026-06-24",
+   "category": "world",
+   "headline": "Magnitude-7.5 earthquake devastates Venezuela",
+   "question": "Which South American country was struck by a devastating magnitude-7.5 earthquake in June 2026?",
+   "answer": "Venezuela",
+   "fact": "A doublet earthquake — a 7.2 foreshock followed by a 7.5 mainshock — struck Yaracuy state, causing severe damage in Caracas. The death toll later passed 3,000, with damage estimated at about 6% of Venezuela's GDP.",
+   "source": "https://apnews.com/article/venezuela-earthquake-caracas-7179acaee70a9c543f953852f15d4814"
+  },
+  {
+   "id": "2026-06-24-south-africa-worldcup",
+   "date": "2026-06-24",
+   "category": "sport",
+   "headline": "South Africa reach a World Cup knockout stage for the first time",
+   "question": "Which African nation reached the FIFA World Cup knockout stage for the first time in 2026 after beating South Korea 1-0?",
+   "answer": "South Africa",
+   "fact": "South Africa finished second in Group A. Co-hosts Canada and Bosnia and Herzegovina also advanced from their group for the first time.",
+   "source": "https://www.france24.com/en/live-news/20260625-south-africa-stun-south-korea-to-make-world-cup-history"
+  },
+  {
+   "id": "2026-06-24-ebola-france",
+   "date": "2026-06-24",
+   "category": "world",
+   "headline": "France confirms first Ebola case outside Africa in current outbreak",
+   "question": "In June 2026, which European country confirmed the first Ebola case outside Africa in the ongoing epidemic?",
+   "answer": "France",
+   "fact": "A humanitarian worker returning from the Democratic Republic of the Congo tested positive, becoming the first case identified outside Africa in the 2026 Ebola epidemic.",
+   "source": "https://www.abs-cbn.com/news/health-science/2026/6/24/france-detects-first-ebola-case-outside-africa-in-current-outbreak-1815"
+  },
+  {
+   "id": "2026-06-24-colombia-election",
+   "date": "2026-06-24",
+   "category": "elections",
+   "headline": "Abelardo de la Espriella declared Colombia's president-elect",
+   "question": "Who won the 2026 Colombian presidential election?",
+   "answer": "Abelardo de la Espriella",
+   "fact": "Colombia's National Electoral Council declared Abelardo de la Espriella president-elect after Iván Cepeda of the Historic Pact conceded defeat.",
+   "source": "https://www.cbsnews.com/news/colombia-presidential-election-abelardo-de-la-espriella-winner/"
+  }
+ ]
+}
