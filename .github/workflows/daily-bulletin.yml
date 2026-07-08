@@ -1,0 +1,55 @@
+name: Daily bulletin
+
+on:
+  schedule:
+    # 05:30 UTC: yesterday's Current Events portal page is reasonably complete.
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Target day (YYYY-MM-DD), default yesterday UTC"
+        required: false
+      republish:
+        description: "Rebuild manifest from content/bulletins.json without drafting"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-bulletin
+  cancel-in-progress: false
+
+jobs:
+  bulletin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install anthropic
+
+      - name: Draft and publish
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.date }}" ]; then ARGS="--date ${{ inputs.date }}"; fi
+          if [ "${{ inputs.republish }}" = "true" ]; then ARGS="$ARGS --republish"; fi
+          python pipeline/daily_bulletin.py $ARGS
+
+      - name: Commit and push
+        run: |
+          git config user.name "quizhard-bulletin-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes to publish"
+          else
+            git commit -m "bulletin: $(date -u +%F) update"
+            git push
+          fi

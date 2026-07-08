@@ -1,0 +1,9 @@
+{
+ "version": 2,
+ "files": [
+  {
+   "path": "content/bulletins.json",
+   "sha256": "611be70e39c4004d57513b142c60946877bde520633e0359d097ded147410d61"
+  }
+ ]
+}
